@@ -117,9 +117,6 @@ const EngagementDashboard = lazy(() =>
     default: module.EngagementDashboard,
   })),
 );
-const SupportPage = lazy(() =>
-  import('./features/support/SupportPage').then(module => ({ default: module.SupportPage })),
-);
 const KnowledgeMap = lazy(() =>
   import('./features/map/KnowledgeMap').then(module => ({ default: module.KnowledgeMap })),
 );
@@ -895,7 +892,6 @@ export default function App() {
               ['Direitos e transparência', Scale],
               ['Forks e derivados', GitFork],
               ['Agradecimentos', HeartHandshake],
-              ['Apoiar o projeto', HeartHandshake],
               ['Processo do projeto', Workflow],
             ],
           },
@@ -924,7 +920,6 @@ export default function App() {
             items: [
               ['Novidades', Newspaper],
               ['Agradecimentos', HeartHandshake],
-              ['Apoiar o projeto', HeartHandshake],
               ['Direitos e transparência', Scale],
               ['Forks e derivados', GitFork],
               ['Processo do projeto', Workflow],
@@ -1161,7 +1156,6 @@ export default function App() {
                   'Direitos e transparência': 'Regras e transparência',
                   'Forks e derivados': 'Derivações da comunidade',
                   Agradecimentos: 'Comunidade da expedição',
-                  'Apoiar o projeto': 'Apoiar a expedição',
                   'Processo do projeto': 'Como a expedição nasceu',
                 };
                 const visibleLabel =
@@ -1308,8 +1302,6 @@ export default function App() {
             <SchoolModePage />
           ) : active === 'Novidades' ? (
             <ReleaseNotes />
-          ) : active === 'Apoiar o projeto' ? (
-            <SupportPage />
           ) : active === 'Agradecimentos' ? (
             <AcknowledgementsPage />
           ) : active === 'Direitos e transparência' ? (
@@ -1486,9 +1478,6 @@ export default function App() {
             </button>
             <button className="about-link" onClick={() => selectSection('Processo do projeto')}>
               Processo do projeto
-            </button>
-            <button className="about-link" onClick={() => selectSection('Apoiar o projeto')}>
-              Apoiar opcionalmente
             </button>
           </nav>
           <p className="footer-demo">

@@ -7,7 +7,6 @@ Creé este índice para que cualquiera pueda entender el proyecto sin conocer to
 - [Ejecutarlo localmente](RUN.md)
 - [Resumen de arquitectura](ARQUITECTURA.md)
 - [Contribuir](CONTRIBUIR.md)
-- [Apoyo voluntario](APOYO_VOLUNTARIO.md)
 - [Decisiones y cronología](DECISIONES.md)
 - [Publicar en Cloudflare](PUBLICAR.md)
 

@@ -15,10 +15,6 @@ export const releaseNotes = [
     'O selo do acervo e o botão de curtida ganharam texto, ícone e contornos com mais contraste no tema base. O foco pelo teclado e os estados de interação também ficaram mais claros.',
   ],
   [
-    'Uma forma opcional de apoiar o projeto',
-    'Se o Estude com Calma foi útil, agora é possível contribuir por Pix. O apoio é voluntário; todo o conteúdo continua gratuito e aberto, sem vantagens ou cobranças.',
-  ],
-  [
     'Um lugar de estudo com identidade brasileira',
     'Os banners agora apresentam caminhos próprios para estudar com calma ou explorar em modo aventura. A página inicial também celebra a origem brasileira do projeto e quem o criou.',
   ],
